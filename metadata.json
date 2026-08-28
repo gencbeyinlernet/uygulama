@@ -1,0 +1,6 @@
+{
+  "name": "Yapay Zekâ Dedektifleri",
+  "description": "6-8 yaş çocukları için yapay zekânın doğru, faydalı ve etik kullanımını öğreten eğlenceli ve interaktif bir sınıf içi ve bireysel kart oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
